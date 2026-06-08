@@ -90,5 +90,7 @@ Interactive slicers allow users to explore player ranking history.
   ---
 
   ## Screenshots
+  <img width="330" height="312" alt="image" src="https://github.com/user-attachments/assets/f3286314-543d-4939-9622-95d7aa2c044e" />
+  <img width="788" height="300" alt="image" src="https://github.com/user-attachments/assets/bbddace6-46ed-44a3-a10a-b3dc56d59a80" />
   <img width="1301" height="727" alt="image" src="https://github.com/user-attachments/assets/e94a1a4e-e760-4530-b731-1c623c6c5f3b" />
 
