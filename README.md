@@ -86,3 +86,9 @@ Interactive slicers allow users to explore player ranking history.
 * Business Question Analysis
 * Power BI Dashboard Development
 * Data Visualisation
+
+  ---
+
+  ## Screenshots
+  <img width="1301" height="727" alt="image" src="https://github.com/user-attachments/assets/e94a1a4e-e760-4530-b731-1c623c6c5f3b" />
+
